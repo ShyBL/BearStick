@@ -70,3 +70,6 @@ TagManager:
   - name: Front Layer
     uniqueID: 1604884155
     locked: 0
+  - name: New Layer 10
+    uniqueID: 3731878681
+    locked: 0
